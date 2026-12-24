@@ -48,6 +48,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 4.0.1](https://github.com/azurecurve/azrcrv-nearby/releases/tag/v4.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 4.0.0](https://github.com/azurecurve/azrcrv-nearby/releases/tag/v4.0.0)
 
 * Rewritten to the current azurecurve plugin structure (namespaced, split into includes/ files), matching Shortcodes in Comments.

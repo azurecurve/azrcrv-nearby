@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Nearby
  * Description:		Creates table of nearby locations based on GPS co-ordinates.
- * Version:			4.0.0
+ * Version:			4.0.1
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
